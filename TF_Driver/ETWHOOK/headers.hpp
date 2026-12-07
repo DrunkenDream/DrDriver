@@ -1,0 +1,18 @@
+#pragma once
+
+#include <ntifs.h>
+#include <ntdef.h>
+#include <ntddk.h>
+#include <wdm.h>
+#include <ntstatus.h>
+#include <ntimage.h>
+#include <ntstrsafe.h>
+#include <intrin.h>
+#include <intsafe.h>
+#include <evntrace.h>
+#include <wmistr.h>
+#include<windef.h>
+#include <ntifs.h>
+#include <ntimage.h>
+#include <wdm.h>
+#include <intrin.h>
